@@ -1,0 +1,34 @@
+# Go
+*.exe
+*.test
+*.out
+vendor/
+/kingfish
+/dist/
+
+# SSH / credentials — kingfish authenticates via SSH public key and
+# WebAuthn only; no static keys or credentials are ever committed
+*.pem
+*.key
+!*.example.key
+id_rsa
+id_ed25519
+*.kubeconfig
+.env
+.env.*
+!.env.example
+secrets/
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
+# Personal/machine-specific agent config — never project-level.
+# Shared workflow tooling (.specify/, .claude/skills/) is tracked
+# deliberately and is NOT covered by this section.
+.claude/settings.local.json
+.cursor/
+.windsurf/
+.clinerules/
